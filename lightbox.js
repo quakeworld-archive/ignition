@@ -1,6 +1,6 @@
 const style = document.createElement("style");
 style.textContent = `
-  .lightbox { padding: 0; border: 0; background: none; max-width: none; max-height: none; }
+  .lightbox { margin: auto; padding: 0; border: 0; background: none; max-width: none; max-height: none; }
   .lightbox::backdrop { background: rgb(0 0 0 / 85%); }
   .lightbox img { display: block; min-width: min(95vw, 960px); max-width: 95vw; max-height: 95vh; object-fit: contain; }
   .lightbox[open]:has(> :nth-child(2)) { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; max-width: 98vw; max-height: 98vh; }
